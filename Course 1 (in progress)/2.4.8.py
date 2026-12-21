@@ -21,8 +21,9 @@
 #|  rem = rem%10 |      rem %= 10       |
 #|j=j-(i+var+rem)|    j-=(i+var+rem)    |
 #|  x = x ** 2   |       x **= 2        |
-a = 6
-b = 3
-a /= 2 * b
-print(a)
+
+
+
+
+
 
