@@ -1,15 +1,6 @@
-x = 1
-y = 2
-z = x
-x = y
-y = z
-print(x, y)
-
-x = int(input())
-y = int(input())
-
-x = x // y
-y = y // x
-
-print(y)
-
+lst = [1, 2, 3, 4, 5]
+lst.insert(1, 6)
+del lst[0]
+lst.append(1)
+ 
+print(lst) 
